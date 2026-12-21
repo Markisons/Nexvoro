@@ -1,0 +1,11 @@
+# robots.txt for Nexvoro
+# Uncomment and set your real domain if different from nexvoro.com
+# Host: https://nexvoro.com
+# Sitemap: https://nexvoro.com/sitemap.xml
+
+User-agent: *
+Allow: /
+
+Disallow: /404.html
+
+Sitemap: https://nexvoro.com/sitemap.xml

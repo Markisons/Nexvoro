@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://nexvoro.com/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexvoro.com/" />
+    <xhtml:link rel="alternate" hreflang="lv" href="https://nexvoro.com/?lang=lv" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nexvoro.com/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexvoro.com/" />
+  </url>
+  <url>
+    <loc>https://nexvoro.com/contact.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexvoro.com/contact.html" />
+    <xhtml:link rel="alternate" hreflang="lv" href="https://nexvoro.com/contact.html?lang=lv" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nexvoro.com/contact.html?lang=ru" />
+  </url>
+  <url>
+    <loc>https://nexvoro.com/dashboard.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexvoro.com/dashboard.html" />
+    <xhtml:link rel="alternate" hreflang="lv" href="https://nexvoro.com/dashboard.html?lang=lv" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nexvoro.com/dashboard.html?lang=ru" />
+  </url>
+  <url>
+    <loc>https://nexvoro.com/cookies.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://nexvoro.com/privacy.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://nexvoro.com/terms.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
